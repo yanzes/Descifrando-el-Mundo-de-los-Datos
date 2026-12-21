@@ -47,19 +47,19 @@ portada = portada.resize((front_w, front_h), Image.LANCZOS)
 img.paste(portada, (front_left + int(round(BLEED*DPI)), int(round(BLEED*DPI))))
 
 # Back cover text
-back_text = """Analizar datos no es un privilegio de genios: es una forma de pensar con sentido comun.
+back_text = """Analizar datos no es un privilegio de genios: es una forma de pensar con sentido común.
 
-Durante mas de diez anos trabajando entre datos, preguntas dificiles y decisiones reales, aprendi que la diferencia entre el caos y la claridad no esta en la formula mas compleja, sino en saber mirar. Este libro nace para devolverle a la sociedad parte de ese camino: una guia practica, visual y cercana para quienes estan dando sus primeros pasos en el mundo de los datos.
+Durante más de diez años trabajando entre datos, preguntas difíciles y decisiones reales, aprendí que la diferencia entre el caos y la claridad no está en la fórmula más compleja, sino en saber mirar. Este libro nace para devolverle a la sociedad parte de ese camino: una guía práctica, visual y cercana para quienes están dando sus primeros pasos en el mundo de los datos.
 
-A lo largo de 18 capitulos progresivos, aprenderas a limpiar, transformar, consultar y comunicar informacion con herramientas como Python, Pandas, SQL, Seaborn, Plotly y Jupyter Notebooks, respaldado por ejercicios resueltos, un proyecto final guiado y un repositorio listo para ejecutar.
+A lo largo de 18 capítulos progresivos, aprenderás a limpiar, transformar, consultar y comunicar información con herramientas como Python, Pandas, SQL, Seaborn, Plotly y Jupyter Notebooks, respaldado por ejercicios resueltos, un proyecto final guiado y un repositorio listo para ejecutar.
 
-Pero este libro tambien es una promesa personal: un legado para mis hijos y una prueba de que los suenos se cumplen cuando se combinan constancia, mejora continua y ganas de ayudar a otros.
+Pero este libro también es una promesa personal: un legado para mis hijos y una prueba de que los sueños se cumplen cuando se combinan constancia, mejora continua y ganas de ayudar a otros.
 
-Formato: 18 capitulos en 5 partes - Anexos A-E (glosario, herramientas, recursos, solucionario y proyecto final)
-Stack practico: Python, Pandas, SQL, Seaborn, Plotly y Jupyter Notebooks
+Formato: 18 capítulos en 5 partes · Anexos A–E (glosario, herramientas, recursos, solucionario y proyecto final)
+Stack práctico: Python, Pandas, SQL, Seaborn, Plotly y Jupyter Notebooks
 Recursos: github.com/yanzes/Descifrando-el-Mundo-de-los-Datos
 
-Autor / Edicion: YANCO - 2026"""
+Autor / Edición: YANCO · 2026"""
 
 margin = int(round(0.5 * DPI))
 text_x = int(round(BLEED * DPI)) + margin

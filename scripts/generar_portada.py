@@ -9,7 +9,7 @@ y genera, sin escalar:
     libro/assets/portada.jpg   (calidad 92, para HTML, PDF y EPUB)
     libro/assets/portada.png   (sin pérdida)
 
-La portada debe tener proporción 2:3 (por ejemplo, 832 x 1248 o 1600 x 2400).
+La portada debe tener proporción 10:16 para KDP (por ejemplo, 1600 x 2560).
 Para cambiar el diseño, reemplaza `portada-fuente.*` y vuelve a ejecutar este
 script y los dos scripts de construcción.
 """
@@ -46,10 +46,10 @@ def main() -> None:
 
     ancho, alto = img.size
     proporcion = ancho / alto
-    if abs(proporcion - 2 / 3) > 0.01:
+    if abs(proporcion - 10 / 16) > 0.01:
         print(
             f"Aviso: la portada mide {ancho} x {alto} px (proporción {proporcion:.3f}); "
-            "lo esperado para 6 x 9 pulgadas es 2:3 (0.667)."
+            "lo esperado para la portada de eBook en KDP es 10:16 (0.625)."
         )
 
     guardar = {"optimize": True}
