@@ -1,0 +1,453 @@
+/* ============================================================
+   Descifrando el Mundo de los Datos — estilos de e-book
+   Paleta y jerarquía tomadas de la portada:
+   papel crema, tinta negra, dorado (antetítulo), burdeos (subtítulo)
+   y azul del logotipo.
+   Pantalla: lectura cómoda tipo libro.
+   Impresión / PDF: página 6 x 9 pulgadas (formato de libro).
+   ============================================================ */
+
+:root {
+  --tinta: #121310;
+  --titulo: #11120f;
+  --gris: #6a655b;
+  --azul: #14429c;
+  --azul-oscuro: #002787;
+  --oro: #a9852f;
+  --oro-claro: #d8c187;
+  --burdeos: #8a3238;
+  --papel: #fbf9f4;
+  --fondo: #e7e2d7;
+  --suave: #f4f0e6;
+  --borde: #e4ddcc;
+  --linea: #d8cfbc;
+}
+
+* { box-sizing: border-box; }
+
+html { font-size: 17px; scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--tinta);
+  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Página de portada (pantalla) ---------- */
+.cover-page {
+  display: flex;
+  justify-content: center;
+  padding: 2.6rem 1rem 0.5rem;
+}
+.cover-page img {
+  width: min(430px, 88vw);
+  height: auto;
+  display: block;
+  border-radius: 6px;
+  box-shadow: 0 24px 60px rgba(17, 18, 15, 0.32), 0 4px 14px rgba(17, 18, 15, 0.18);
+}
+
+/* ---------- Páginas tipo libro ---------- */
+.pagina {
+  max-width: 820px;
+  margin: 1.8rem auto;
+  background: var(--papel);
+  border: 1px solid rgba(17, 18, 15, 0.06);
+  border-radius: 8px;
+  box-shadow: 0 10px 34px rgba(17, 18, 15, 0.09);
+  padding: 3.2rem 3.6rem;
+}
+
+.eyebrow {
+  margin: 0 0 1.2rem;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--oro);
+}
+
+/* ---------- Acerca de este libro ---------- */
+.about-page p { margin: 0.8rem 0; }
+.about-page h1, .about-page h2 { display: none; }
+.about-page h3 {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 1.05rem;
+  color: var(--titulo);
+  margin: 1.6rem 0 0.4rem;
+}
+.about-page hr { display: none; }
+.about-page ul { padding-left: 1.2rem; }
+.about-page li { margin: 0.35rem 0; }
+
+/* ---------- Derechos de autor ---------- */
+.derechos-page p { margin: 0.55rem 0; }
+.derechos-page p:first-of-type {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--titulo);
+  margin-top: 0.4rem;
+}
+.derechos-page hr { display: none; }
+
+/* ---------- Tabla de contenido ---------- */
+.toc-page { padding-top: 2.8rem; }
+.toc-lista { list-style: none; margin: 0; padding: 0; }
+.toc-lista li { margin: 0; }
+
+.toc-lista a {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  color: var(--tinta);
+  text-decoration: none;
+  padding: 0.32rem 0;
+  border-radius: 4px;
+}
+.toc-lista a:hover { color: var(--azul); }
+
+.toc-intro > a {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 0.98rem;
+}
+
+.toc-part { margin-top: 1.35rem; }
+.toc-part > a {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--titulo);
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid var(--linea);
+}
+.toc-caps {
+  list-style: none;
+  margin: 0.25rem 0 0;
+  padding: 0 0 0 0.15rem;
+}
+.toc-caps a { font-size: 0.98rem; }
+.toc-num {
+  flex: 0 0 1.9rem;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--burdeos);
+  letter-spacing: 0.04em;
+}
+.toc-label { flex: 0 1 auto; }
+.toc-dots {
+  flex: 1 1 auto;
+  border-bottom: 1px dotted var(--linea);
+  transform: translateY(-0.28em);
+  min-width: 1rem;
+}
+.toc-pg {
+  display: none;
+  flex: 0 0 auto;
+  min-width: 2.2rem;
+  text-align: right;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--gris);
+}
+
+/* ---------- Contenido principal ---------- */
+.lectura { margin-top: 1.8rem; }
+
+.chapter { padding-top: 0.4rem; }
+
+.chapter-open { margin-bottom: 2rem; }
+.chapter-kicker {
+  margin: 0 0 0.35rem;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--oro);
+}
+.chapter-open h2 {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 2.05rem;
+  line-height: 1.14;
+  font-weight: 800;
+  color: var(--titulo);
+  margin: 0 0 0.7rem;
+  letter-spacing: -0.015em;
+}
+.chapter-part {
+  margin: 0;
+  padding-top: 0.65rem;
+  border-top: 2px solid var(--oro);
+  display: inline-block;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 0.8rem;
+  color: var(--gris);
+  letter-spacing: 0.02em;
+}
+
+h1, h3, h4 {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--titulo);
+  line-height: 1.25;
+}
+h3 {
+  font-size: 1.22rem;
+  margin: 2.1rem 0 0.6rem;
+  padding-left: 0.75rem;
+  border-left: 3px solid var(--burdeos);
+}
+h4 { font-size: 1.05rem; margin: 1.5rem 0 0.4rem; }
+
+p { margin: 0.85rem 0; }
+strong { color: #0e0f0d; }
+em { color: #3a352d; }
+
+a { color: var(--azul); text-underline-offset: 2px; }
+
+ul, ol { padding-left: 1.35rem; margin: 0.8rem 0; }
+li { margin: 0.32rem 0; }
+li::marker { color: var(--burdeos); }
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--borde);
+  margin: 2rem 0;
+}
+
+/* ---------- Citas y notas ---------- */
+blockquote {
+  margin: 1.4rem 0;
+  padding: 0.85rem 1.15rem;
+  background: #f7f2e6;
+  border-left: 4px solid var(--burdeos);
+  border-radius: 0 8px 8px 0;
+  color: #3a322a;
+  font-size: 0.98rem;
+}
+blockquote p { margin: 0.35rem 0; }
+blockquote strong { color: #7a2b31; }
+
+/* ---------- Código ---------- */
+code {
+  font-family: Consolas, "Cascadia Code", "Courier New", monospace;
+  font-size: 0.86em;
+  background: #f3eee1;
+  color: var(--burdeos);
+  padding: 0.12em 0.38em;
+  border-radius: 4px;
+}
+
+.codehilite {
+  margin: 1.25rem 0;
+  background: #151513;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: inset 0 0 0 1px rgba(216, 193, 135, 0.16);
+}
+.codehilite pre {
+  margin: 0;
+  padding: 1.05rem 1.2rem;
+  overflow-x: auto;
+  color: #ebe7dc;
+  font-size: 0.84rem;
+  line-height: 1.55;
+}
+.codehilite code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+  font-size: inherit;
+}
+
+/* ---------- Tablas ---------- */
+.table-wrap {
+  margin: 1.35rem 0;
+  overflow-x: auto;
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  background: #fffdf9;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+thead th {
+  background: #f3eee2;
+  color: var(--titulo);
+  font-weight: 700;
+  text-align: left;
+  white-space: nowrap;
+}
+th, td {
+  padding: 0.58rem 0.75rem;
+  border-bottom: 1px solid #ece6d8;
+  vertical-align: top;
+  text-align: left;
+}
+tbody tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) td { background: #faf8f2; }
+td code { white-space: nowrap; }
+
+/* ---------- Separadores de parte (estilo de la portada) ---------- */
+.part {
+  margin: 2.4rem 0 0.6rem;
+  padding: 2.6rem 2.4rem;
+  border-radius: 16px;
+  border: 1px solid var(--borde);
+  border-top: 5px solid var(--oro);
+  color: var(--tinta);
+  background:
+    radial-gradient(700px 320px at 88% 12%, rgba(169, 133, 47, 0.14), transparent 60%),
+    radial-gradient(620px 320px at 8% 100%, rgba(138, 50, 56, 0.09), transparent 60%),
+    linear-gradient(160deg, #fdfcf8 0%, #f4efe4 100%);
+  box-shadow: 0 18px 40px rgba(17, 18, 15, 0.10);
+}
+.part-kicker {
+  margin: 0 0 0.5rem;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--oro);
+}
+.part h1 {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 2.05rem;
+  line-height: 1.14;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  color: var(--titulo);
+  margin: 0 0 0.9rem;
+}
+.part-sub {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 0.9rem;
+  color: var(--burdeos);
+  letter-spacing: 0.02em;
+}
+
+/* ---------- Figuras ---------- */
+.figura {
+  margin: 1.6rem 0;
+  text-align: center;
+}
+.figura img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background: #fff;
+}
+.figura figcaption {
+  margin-top: 0.6rem;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--gris);
+  text-align: left;
+}
+.figura figcaption strong { color: var(--titulo); }
+
+/* ---------- Pantallas pequeñas ---------- */
+@media screen and (max-width: 720px) {
+  html { font-size: 16.5px; }
+  .pagina { margin: 0.9rem; padding: 1.7rem 1.3rem; border-radius: 6px; }
+  .chapter-open h2 { font-size: 1.65rem; }
+  .part { padding: 1.8rem 1.4rem; }
+  .part h1 { font-size: 1.6rem; }
+}
+
+/* ============================================================
+   Impresión y PDF: 6 x 9 pulgadas
+   ============================================================ */
+@media print {
+  @page { size: 6in 9in; margin: 0.72in 0.66in 0.8in; }
+
+  html { font-size: 10.4pt; }
+  body { background: #fff; color: var(--tinta); line-height: 1.62; }
+
+  .cover-page { display: none; }
+
+  .pagina {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .lectura { margin-top: 0; }
+
+  .about-page {
+    break-after: page;
+    min-height: 6.9in;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .derechos-page { break-after: page; padding-top: 1.5rem; }
+  .toc-page { padding-top: 0; break-after: page; }
+  .toc-page .eyebrow { margin-bottom: 0.7rem; }
+  .toc-lista a { padding: 0.02rem 0; line-height: 1.3; }
+  .toc-caps a { font-size: 0.86rem; }
+  .toc-part { margin-top: 0.3rem; }
+  .toc-part > a { font-size: 0.68rem; padding-bottom: 0.08rem; }
+  .toc-intro > a { font-size: 0.9rem; }
+  .toc-num { font-size: 0.7rem; }
+  .toc-pg { font-size: 0.76rem; }
+
+  .part {
+    break-before: page;
+    break-after: page;
+    margin: 0;
+    min-height: 6.85in;
+    padding: 1.5rem 1.4rem;
+    border-radius: 14px;
+    box-shadow: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .part h1 { font-size: 1.85rem; }
+
+  .chapter { break-before: page; padding-top: 0; }
+  .chapter-open { margin-bottom: 1.5rem; }
+
+  .toc-pg { display: inline; }
+  .toc-lista a { padding: 0.22rem 0; }
+  .toc-part { margin-top: 1.05rem; }
+
+  h1, h2, h3, h4 { break-after: avoid; }
+  blockquote { break-inside: avoid; }
+  .table-wrap { overflow: visible; break-inside: avoid; }
+  .figura { margin: 1rem 0; break-inside: avoid; }
+  .figura img { border-radius: 4px; }
+  .figura figcaption { margin-top: 0.35rem; font-size: 8pt; line-height: 1.4; }
+  table { font-size: 8.6pt; }
+  th, td { padding: 0.4rem 0.5rem; }
+  .codehilite pre { font-size: 7.9pt; white-space: pre-wrap; word-break: break-word; }
+  .codehilite { break-inside: auto; }
+  hr { display: none; }
+  a { color: inherit; text-decoration: none; }
+  p, li { orphans: 3; widows: 3; }
+}

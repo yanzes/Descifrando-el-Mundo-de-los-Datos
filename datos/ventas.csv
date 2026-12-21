@@ -1,0 +1,401 @@
+id_venta,fecha,producto,categoria,ciudad,canal,cantidad,precio_unitario,ventas
+1380,2024-01-02,Galletas,Snacks,Barranquilla,Tienda,6,6500,39000
+1103,2024-01-03,Barra de cereal,Snacks,Barranquilla,Online,3,4200,12600
+1302,2024-01-04,Té verde,Bebidas,Barranquilla,Tienda,2,12000,24000
+1232,2024-01-08,Barra de cereal,Snacks,Medellín,Online,4,4200,16800
+1299,2024-01-08,Barra de cereal,Snacks,Barranquilla,Online,8,4200,33600
+1271,2024-01-09,Galletas,Snacks,Bogotá,Tienda,9,6500,58500
+1368,2024-01-09,Maní,Snacks,Medellín,Tienda,10,5000,50000
+1169,2024-01-09,Barra de cereal,Snacks,Medellín,Online,2,4200,8400
+1137,2024-01-12,Prensa francesa,Accesorios,Bogotá,Tienda,3,85000,255000
+1384,2024-01-12,Chocolate,Bebidas,Barranquilla,Tienda,6,9500,57000
+1146,2024-01-13,Maní,Snacks,Cali,Tienda,7,5000,35000
+1327,2024-01-14,Té verde,Bebidas,Medellín,Tienda,3,12000,36000
+1116,2024-01-14,Taza artesanal,Accesorios,Barranquilla,Online,7,35000,245000
+1249,2024-01-16,Maní,Snacks,Bogotá,Tienda,7,5000,35000
+1351,2024-01-17,Té verde,Bebidas,Bogotá,Tienda,1,12000,12000
+1396,2024-01-17,Barra de cereal,Snacks,Barranquilla,Tienda,8,4200,33600
+1055,2024-01-17,Galletas,Snacks,Bogotá,Tienda,5,6500,32500
+1149,2024-01-22,Maní,Snacks,Barranquilla,Online,4,5000,20000
+1035,2024-01-24,Barra de cereal,Snacks,Bogotá,Tienda,1,4200,4200
+1278,2024-01-24,Barra de cereal,Snacks,Bogotá,Online,4,4200,16800
+1044,2024-01-25,Prensa francesa,Accesorios,Barranquilla,Tienda,6,85000,510000
+1386,2024-01-25,Galletas,Snacks,Bogotá,Online,2,6500,13000
+1068,2024-01-28,Barra de cereal,Snacks,Cali,Online,1,4200,4200
+1126,2024-01-29,Galletas,Snacks,Medellín,Tienda,8,6500,52000
+1216,2024-01-30,Té verde,Bebidas,Bogotá,Tienda,1,12000,12000
+1279,2024-01-31,Galletas,Snacks,Medellín,Tienda,1,6500,6500
+1245,2024-01-31,Prensa francesa,Accesorios,Medellín,Online,3,85000,255000
+1006,2024-02-01,Galletas,Snacks,Barranquilla,Online,2,6500,13000
+1195,2024-02-02,Maní,Snacks,Cali,Tienda,10,5000,50000
+1171,2024-02-02,Té verde,Bebidas,Barranquilla,Online,9,12000,108000
+1000,2024-02-02,Prensa francesa,Accesorios,Medellín,Online,8,85000,680000
+1032,2024-02-03,Prensa francesa,Accesorios,Cali,Tienda,10,85000,850000
+1358,2024-02-03,Maní,Snacks,Medellín,Tienda,1,5000,5000
+1132,2024-02-03,Galletas,Snacks,Cali,Online,6,6500,39000
+1375,2024-02-04,Maní,Snacks,Cali,Tienda,6,5000,30000
+1009,2024-02-04,Maní,Snacks,Bogotá,Tienda,10,5000,50000
+1242,2024-02-04,Prensa francesa,Accesorios,Barranquilla,Tienda,7,85000,595000
+1086,2024-02-05,Taza artesanal,Accesorios,Cali,Tienda,4,35000,140000
+1217,2024-02-05,Prensa francesa,Accesorios,Medellín,Tienda,1,85000,85000
+1257,2024-02-07,Chocolate,Bebidas,Medellín,Tienda,8,9500,76000
+1170,2024-02-08,Prensa francesa,Accesorios,Barranquilla,Online,10,85000,850000
+1321,2024-02-09,Chocolate,Bebidas,Medellín,Tienda,6,9500,57000
+1309,2024-02-09,Té verde,Bebidas,Bogotá,Tienda,7,12000,84000
+1119,2024-02-11,Maní,Snacks,Cali,Online,8,5000,40000
+1364,2024-02-12,Chocolate,Bebidas,Cali,Online,6,9500,57000
+1197,2024-02-13,Maní,Snacks,Medellín,Tienda,1,5000,5000
+1312,2024-02-13,Prensa francesa,Accesorios,Bogotá,Tienda,9,85000,765000
+1385,2024-02-14,Té verde,Bebidas,Barranquilla,Tienda,3,12000,36000
+1017,2024-02-16,Té verde,Bebidas,Cali,Online,10,12000,120000
+1220,2024-02-16,Barra de cereal,Snacks,Medellín,Online,8,4200,33600
+1156,2024-02-16,Taza artesanal,Accesorios,Bogotá,Tienda,1,35000,35000
+1073,2024-02-17,Prensa francesa,Accesorios,Bogotá,Tienda,10,85000,850000
+1305,2024-02-21,Chocolate,Bebidas,Barranquilla,Tienda,1,9500,9500
+1099,2024-02-21,Prensa francesa,Accesorios,Medellín,Tienda,5,85000,425000
+1240,2024-02-21,Café molido,Bebidas,Medellín,Tienda,1,18000,18000
+1328,2024-02-21,Prensa francesa,Accesorios,Cali,Online,8,85000,680000
+1117,2024-02-21,Galletas,Snacks,Medellín,Tienda,1,6500,6500
+1255,2024-02-22,Prensa francesa,Accesorios,Cali,Online,10,85000,850000
+1181,2024-02-25,Taza artesanal,Accesorios,Barranquilla,Online,9,35000,315000
+1356,2024-02-25,Taza artesanal,Accesorios,Bogotá,Online,10,35000,350000
+1272,2024-02-25,Café molido,Bebidas,Medellín,Tienda,6,18000,108000
+1057,2024-02-26,Maní,Snacks,Cali,Tienda,4,5000,20000
+1389,2024-02-26,Maní,Snacks,Cali,Tienda,6,5000,30000
+1286,2024-02-28,Té verde,Bebidas,Cali,Online,6,12000,72000
+1082,2024-02-28,Galletas,Snacks,Cali,Tienda,7,6500,45500
+1177,2024-02-29,Prensa francesa,Accesorios,Cali,Tienda,1,85000,85000
+1349,2024-03-01,Prensa francesa,Accesorios,Medellín,Online,2,85000,170000
+1186,2024-03-01,Chocolate,Bebidas,Cali,Online,5,9500,47500
+1040,2024-03-01,Maní,Snacks,Medellín,Tienda,1,5000,5000
+1167,2024-03-02,Chocolate,Bebidas,Cali,Tienda,1,9500,9500
+1261,2024-03-03,Té verde,Bebidas,Barranquilla,Online,1,12000,12000
+1258,2024-03-05,Té verde,Bebidas,Medellín,Tienda,6,12000,72000
+1229,2024-03-05,Barra de cereal,Snacks,Medellín,Tienda,6,4200,25200
+1250,2024-03-06,Taza artesanal,Accesorios,Medellín,Tienda,3,35000,105000
+1391,2024-03-06,Taza artesanal,Accesorios,Medellín,Tienda,8,35000,280000
+1348,2024-03-07,Chocolate,Bebidas,Medellín,Tienda,3,9500,28500
+1022,2024-03-07,Taza artesanal,Accesorios,Barranquilla,Online,7,35000,245000
+1252,2024-03-09,Café molido,Bebidas,Bogotá,Online,3,18000,54000
+1071,2024-03-10,Té verde,Bebidas,Medellín,Online,9,12000,108000
+1397,2024-03-12,Té verde,Bebidas,Cali,Tienda,10,12000,120000
+1051,2024-03-12,Taza artesanal,Accesorios,Medellín,Online,6,35000,210000
+1008,2024-03-14,Taza artesanal,Accesorios,Medellín,Tienda,2,35000,70000
+1101,2024-03-14,Barra de cereal,Snacks,Cali,Tienda,8,4200,33600
+1338,2024-03-15,Barra de cereal,Snacks,Cali,Tienda,4,4200,16800
+1223,2024-03-15,Galletas,Snacks,Barranquilla,Online,1,6500,6500
+1141,2024-03-19,Prensa francesa,Accesorios,Cali,Tienda,6,85000,510000
+1362,2024-03-22,Maní,Snacks,Bogotá,Tienda,2,5000,10000
+1031,2024-03-24,Chocolate,Bebidas,Barranquilla,Tienda,4,9500,38000
+1077,2024-03-24,Galletas,Snacks,Cali,Online,5,6500,32500
+1325,2024-03-25,Chocolate,Bebidas,Cali,Tienda,2,9500,19000
+1147,2024-03-26,Té verde,Bebidas,Medellín,Online,8,12000,96000
+1326,2024-03-27,Prensa francesa,Accesorios,Barranquilla,Online,9,85000,765000
+1188,2024-03-28,Galletas,Snacks,Medellín,Online,10,6500,65000
+1096,2024-03-28,Galletas,Snacks,Bogotá,Online,6,6500,39000
+1383,2024-03-29,Taza artesanal,Accesorios,Bogotá,Tienda,10,35000,350000
+1118,2024-03-30,Café molido,Bebidas,Cali,Online,2,18000,36000
+1314,2024-03-30,Taza artesanal,Accesorios,Barranquilla,Tienda,9,35000,315000
+1345,2024-04-03,Café molido,Bebidas,Bogotá,Online,4,18000,72000
+1210,2024-04-05,Maní,Snacks,Barranquilla,Tienda,8,5000,40000
+1379,2024-04-06,Chocolate,Bebidas,Medellín,Online,5,9500,47500
+1208,2024-04-06,Prensa francesa,Accesorios,Cali,Tienda,8,85000,680000
+1291,2024-04-07,Maní,Snacks,Barranquilla,Online,5,5000,25000
+1205,2024-04-07,Barra de cereal,Snacks,Barranquilla,Online,6,4200,25200
+1215,2024-04-09,Chocolate,Bebidas,Medellín,Online,10,9500,95000
+1280,2024-04-10,Taza artesanal,Accesorios,Bogotá,Tienda,8,35000,280000
+1038,2024-04-11,Taza artesanal,Accesorios,Barranquilla,Online,4,35000,140000
+1142,2024-04-11,Prensa francesa,Accesorios,Medellín,Tienda,1,85000,85000
+1110,2024-04-11,Chocolate,Bebidas,Barranquilla,Tienda,7,9500,66500
+1398,2024-04-12,Chocolate,Bebidas,Barranquilla,Tienda,7,9500,66500
+1313,2024-04-12,Café molido,Bebidas,Bogotá,Tienda,6,18000,108000
+1151,2024-04-12,Té verde,Bebidas,Barranquilla,Online,10,12000,120000
+1298,2024-04-14,Galletas,Snacks,Cali,Tienda,1,6500,6500
+1095,2024-04-15,Prensa francesa,Accesorios,Bogotá,Tienda,7,85000,595000
+1341,2024-04-16,Maní,Snacks,Cali,Tienda,10,5000,50000
+1153,2024-04-17,Té verde,Bebidas,Cali,Online,4,12000,48000
+1270,2024-04-17,Té verde,Bebidas,Medellín,Tienda,1,12000,12000
+1352,2024-04-19,Café molido,Bebidas,Bogotá,Online,10,18000,180000
+1262,2024-04-19,Barra de cereal,Snacks,Medellín,Tienda,2,4200,8400
+1306,2024-04-20,Maní,Snacks,Cali,Online,10,5000,50000
+1189,2024-04-20,Café molido,Bebidas,Medellín,Tienda,9,18000,162000
+1225,2024-04-21,Taza artesanal,Accesorios,Cali,Online,5,35000,175000
+1135,2024-04-21,Barra de cereal,Snacks,Barranquilla,Tienda,5,4200,21000
+1238,2024-04-22,Galletas,Snacks,Bogotá,Tienda,10,6500,65000
+1332,2024-04-23,Galletas,Snacks,Barranquilla,Online,2,6500,13000
+1399,2024-04-23,Maní,Snacks,Medellín,Tienda,10,5000,50000
+1087,2024-04-24,Chocolate,Bebidas,Barranquilla,Tienda,2,9500,19000
+1367,2024-04-25,Café molido,Bebidas,Bogotá,Tienda,8,18000,144000
+1308,2024-04-25,Café molido,Bebidas,Medellín,Online,9,18000,162000
+1337,2024-04-26,Taza artesanal,Accesorios,Barranquilla,Online,8,35000,280000
+1166,2024-04-27,Taza artesanal,Accesorios,Barranquilla,Online,4,35000,140000
+1320,2024-04-27,Prensa francesa,Accesorios,Bogotá,Online,1,85000,85000
+1065,2024-04-29,Té verde,Bebidas,Bogotá,Tienda,8,12000,96000
+1076,2024-04-30,Té verde,Bebidas,Bogotá,Online,6,12000,72000
+1253,2024-04-30,Chocolate,Bebidas,Cali,Online,8,9500,76000
+1293,2024-05-01,Barra de cereal,Snacks,Bogotá,Tienda,9,4200,37800
+1370,2024-05-02,Galletas,Snacks,Bogotá,Online,3,6500,19500
+1168,2024-05-02,Taza artesanal,Accesorios,Medellín,Tienda,6,35000,210000
+1198,2024-05-04,Té verde,Bebidas,Cali,Online,8,12000,96000
+1196,2024-05-05,Galletas,Snacks,Bogotá,Online,4,6500,26000
+1267,2024-05-06,Taza artesanal,Accesorios,Barranquilla,Online,1,35000,35000
+1138,2024-05-07,Maní,Snacks,Barranquilla,Online,5,5000,25000
+1043,2024-05-09,Chocolate,Bebidas,Bogotá,Tienda,1,9500,9500
+1193,2024-05-12,Galletas,Snacks,Bogotá,Tienda,2,6500,13000
+1300,2024-05-13,Chocolate,Bebidas,Barranquilla,Tienda,8,9500,76000
+1052,2024-05-13,Prensa francesa,Accesorios,Barranquilla,Tienda,9,85000,765000
+1392,2024-05-14,Taza artesanal,Accesorios,Barranquilla,Online,2,35000,70000
+1200,2024-05-14,Prensa francesa,Accesorios,Barranquilla,Online,5,85000,425000
+1062,2024-05-14,Prensa francesa,Accesorios,Medellín,Online,9,85000,765000
+1021,2024-05-15,Galletas,Snacks,Medellín,Online,3,6500,19500
+1331,2024-05-15,Maní,Snacks,Barranquilla,Online,8,5000,40000
+1067,2024-05-15,Prensa francesa,Accesorios,Barranquilla,Online,2,85000,170000
+1373,2024-05-16,Prensa francesa,Accesorios,Bogotá,Online,8,85000,680000
+1378,2024-05-19,Café molido,Bebidas,Medellín,Online,8,18000,144000
+1187,2024-05-19,Barra de cereal,Snacks,Medellín,Online,9,4200,37800
+1093,2024-05-21,Café molido,Bebidas,Barranquilla,Online,8,18000,144000
+1026,2024-05-27,Chocolate,Bebidas,Cali,Tienda,5,9500,47500
+1163,2024-05-28,Maní,Snacks,Bogotá,Online,10,5000,50000
+1162,2024-05-29,Barra de cereal,Snacks,Cali,Tienda,2,4200,8400
+1143,2024-05-29,Galletas,Snacks,Bogotá,Tienda,5,6500,32500
+1064,2024-05-30,Taza artesanal,Accesorios,Bogotá,Tienda,7,35000,245000
+1372,2024-05-30,Café molido,Bebidas,Bogotá,Tienda,5,18000,90000
+1247,2024-06-01,Prensa francesa,Accesorios,Medellín,Online,10,85000,850000
+1164,2024-06-01,Galletas,Snacks,Medellín,Tienda,8,6500,52000
+1274,2024-06-02,Maní,Snacks,Medellín,Online,8,5000,40000
+1004,2024-06-07,Prensa francesa,Accesorios,Medellín,Online,2,85000,170000
+1237,2024-06-07,Barra de cereal,Snacks,Bogotá,Tienda,6,4200,25200
+1154,2024-06-07,Galletas,Snacks,Bogotá,Tienda,5,6500,32500
+1090,2024-06-08,Té verde,Bebidas,Barranquilla,Online,6,12000,72000
+1139,2024-06-08,Galletas,Snacks,Barranquilla,Tienda,7,6500,45500
+1081,2024-06-08,Taza artesanal,Accesorios,Cali,Tienda,2,35000,70000
+1353,2024-06-08,Barra de cereal,Snacks,Barranquilla,Tienda,5,4200,21000
+1297,2024-06-09,Taza artesanal,Accesorios,Cali,Tienda,1,35000,35000
+1003,2024-06-09,Chocolate,Bebidas,Bogotá,Online,2,9500,19000
+1120,2024-06-09,Café molido,Bebidas,Medellín,Tienda,9,18000,162000
+1284,2024-06-10,Té verde,Bebidas,Cali,Online,2,12000,24000
+1029,2024-06-11,Prensa francesa,Accesorios,Medellín,Online,1,85000,85000
+1218,2024-06-12,Prensa francesa,Accesorios,Barranquilla,Online,7,85000,595000
+1046,2024-06-12,Galletas,Snacks,Cali,Tienda,10,6500,65000
+1266,2024-06-12,Taza artesanal,Accesorios,Cali,Tienda,2,35000,70000
+1185,2024-06-12,Prensa francesa,Accesorios,Barranquilla,Online,4,85000,340000
+1030,2024-06-13,Chocolate,Bebidas,Bogotá,Online,2,9500,19000
+1019,2024-06-13,Taza artesanal,Accesorios,Cali,Tienda,1,35000,35000
+1213,2024-06-13,Café molido,Bebidas,Cali,Tienda,8,18000,144000
+1221,2024-06-15,Galletas,Snacks,Barranquilla,Tienda,1,6500,6500
+1113,2024-06-16,Prensa francesa,Accesorios,Medellín,Online,3,85000,255000
+1204,2024-06-16,Maní,Snacks,Barranquilla,Tienda,8,5000,40000
+1334,2024-06-17,Maní,Snacks,Bogotá,Tienda,1,5000,5000
+1072,2024-06-18,Galletas,Snacks,Barranquilla,Online,8,6500,52000
+1230,2024-06-18,Café molido,Bebidas,Cali,Online,3,18000,54000
+1175,2024-06-18,Galletas,Snacks,Barranquilla,Tienda,5,6500,32500
+1276,2024-06-19,Maní,Snacks,Barranquilla,Tienda,3,5000,15000
+1053,2024-06-19,Taza artesanal,Accesorios,Cali,Online,4,35000,140000
+1366,2024-06-20,Taza artesanal,Accesorios,Bogotá,Online,5,35000,175000
+1069,2024-06-20,Maní,Snacks,Cali,Online,1,5000,5000
+1123,2024-06-21,Maní,Snacks,Cali,Online,10,5000,50000
+1108,2024-06-21,Galletas,Snacks,Barranquilla,Online,2,6500,13000
+1289,2024-06-22,Prensa francesa,Accesorios,Barranquilla,Online,8,85000,680000
+1075,2024-06-23,Maní,Snacks,Bogotá,Tienda,7,5000,35000
+1275,2024-06-25,Maní,Snacks,Bogotá,Tienda,3,5000,15000
+1281,2024-06-27,Maní,Snacks,Medellín,Tienda,1,5000,5000
+1283,2024-06-28,Prensa francesa,Accesorios,Barranquilla,Tienda,2,85000,170000
+1234,2024-06-29,Barra de cereal,Snacks,Barranquilla,Tienda,3,4200,12600
+1251,2024-06-29,Té verde,Bebidas,Medellín,Online,2,12000,24000
+1202,2024-06-30,Chocolate,Bebidas,Cali,Online,10,9500,95000
+1184,2024-06-30,Barra de cereal,Snacks,Cali,Online,4,4200,16800
+1182,2024-07-01,Maní,Snacks,Medellín,Online,7,5000,35000
+1054,2024-07-01,Té verde,Bebidas,Bogotá,Tienda,3,12000,36000
+1179,2024-07-02,Prensa francesa,Accesorios,Cali,Tienda,6,85000,510000
+1020,2024-07-02,Chocolate,Bebidas,Medellín,Online,9,9500,85500
+1158,2024-07-03,Barra de cereal,Snacks,Bogotá,Online,4,4200,16800
+1114,2024-07-04,Té verde,Bebidas,Cali,Online,1,12000,12000
+1016,2024-07-06,Café molido,Bebidas,Bogotá,Online,10,18000,180000
+1343,2024-07-07,Chocolate,Bebidas,Barranquilla,Tienda,4,9500,38000
+1365,2024-07-08,Barra de cereal,Snacks,Barranquilla,Tienda,3,4200,12600
+1295,2024-07-09,Chocolate,Bebidas,Cali,Tienda,3,9500,28500
+1010,2024-07-11,Prensa francesa,Accesorios,Bogotá,Tienda,4,85000,340000
+1350,2024-07-14,Café molido,Bebidas,Medellín,Tienda,5,18000,90000
+1288,2024-07-17,Maní,Snacks,Medellín,Tienda,7,5000,35000
+1304,2024-07-17,Taza artesanal,Accesorios,Bogotá,Online,6,35000,210000
+1028,2024-07-18,Taza artesanal,Accesorios,Barranquilla,Tienda,9,35000,315000
+1294,2024-07-18,Maní,Snacks,Bogotá,Online,8,5000,40000
+1228,2024-07-19,Taza artesanal,Accesorios,Barranquilla,Tienda,9,35000,315000
+1056,2024-07-19,Maní,Snacks,Medellín,Tienda,3,5000,15000
+1330,2024-07-19,Café molido,Bebidas,Cali,Online,8,18000,144000
+1033,2024-07-21,Té verde,Bebidas,Cali,Tienda,3,12000,36000
+1307,2024-07-21,Galletas,Snacks,Cali,Online,2,6500,13000
+1131,2024-07-21,Té verde,Bebidas,Cali,Tienda,10,12000,120000
+1157,2024-07-22,Maní,Snacks,Medellín,Tienda,4,5000,20000
+1112,2024-07-22,Taza artesanal,Accesorios,Barranquilla,Online,7,35000,245000
+1329,2024-07-22,Barra de cereal,Snacks,Medellín,Online,4,4200,16800
+1133,2024-07-23,Chocolate,Bebidas,Medellín,Online,7,9500,66500
+1125,2024-07-25,Café molido,Bebidas,Bogotá,Online,1,18000,18000
+1130,2024-07-25,Taza artesanal,Accesorios,Medellín,Tienda,6,35000,210000
+1078,2024-07-25,Barra de cereal,Snacks,Barranquilla,Online,8,4200,33600
+1115,2024-07-27,Prensa francesa,Accesorios,Bogotá,Online,10,85000,850000
+1287,2024-07-28,Galletas,Snacks,Medellín,Online,1,6500,6500
+1128,2024-07-29,Galletas,Snacks,Cali,Tienda,10,6500,65000
+1227,2024-07-30,Galletas,Snacks,Cali,Tienda,9,6500,58500
+1265,2024-07-31,Taza artesanal,Accesorios,Bogotá,Tienda,4,35000,140000
+1241,2024-08-01,Maní,Snacks,Medellín,Tienda,1,5000,5000
+1259,2024-08-03,Galletas,Snacks,Medellín,Online,7,6500,45500
+1269,2024-08-04,Galletas,Snacks,Bogotá,Tienda,4,6500,26000
+1393,2024-08-07,Barra de cereal,Snacks,Cali,Tienda,4,4200,16800
+1136,2024-08-08,Té verde,Bebidas,Barranquilla,Tienda,2,12000,24000
+1192,2024-08-10,Prensa francesa,Accesorios,Cali,Online,10,85000,850000
+1268,2024-08-12,Galletas,Snacks,Barranquilla,Tienda,3,6500,19500
+1322,2024-08-12,Prensa francesa,Accesorios,Barranquilla,Online,1,85000,85000
+1342,2024-08-15,Café molido,Bebidas,Medellín,Tienda,2,18000,36000
+1239,2024-08-17,Chocolate,Bebidas,Bogotá,Tienda,2,9500,19000
+1084,2024-08-18,Barra de cereal,Snacks,Cali,Online,4,4200,16800
+1244,2024-08-18,Prensa francesa,Accesorios,Cali,Online,8,85000,680000
+1191,2024-08-18,Maní,Snacks,Bogotá,Tienda,2,5000,10000
+1039,2024-08-19,Barra de cereal,Snacks,Barranquilla,Online,9,4200,37800
+1340,2024-08-20,Galletas,Snacks,Bogotá,Online,5,6500,32500
+1129,2024-08-20,Maní,Snacks,Medellín,Online,8,5000,40000
+1098,2024-08-21,Barra de cereal,Snacks,Medellín,Tienda,9,4200,37800
+1025,2024-08-23,Café molido,Bebidas,Barranquilla,Online,7,18000,126000
+1243,2024-08-25,Galletas,Snacks,Barranquilla,Online,5,6500,32500
+1122,2024-08-27,Café molido,Bebidas,Bogotá,Online,3,18000,54000
+1002,2024-08-27,Prensa francesa,Accesorios,Bogotá,Tienda,1,85000,85000
+1254,2024-08-29,Barra de cereal,Snacks,Barranquilla,Tienda,5,4200,21000
+1315,2024-08-29,Maní,Snacks,Bogotá,Online,7,5000,35000
+1371,2024-08-30,Maní,Snacks,Cali,Tienda,2,5000,10000
+1155,2024-08-30,Café molido,Bebidas,Barranquilla,Online,1,18000,18000
+1236,2024-08-30,Té verde,Bebidas,Barranquilla,Online,10,12000,120000
+1310,2024-08-31,Barra de cereal,Snacks,Medellín,Online,1,4200,4200
+1107,2024-08-31,Taza artesanal,Accesorios,Bogotá,Tienda,1,35000,35000
+1161,2024-08-31,Barra de cereal,Snacks,Bogotá,Online,2,4200,8400
+1121,2024-09-01,Taza artesanal,Accesorios,Bogotá,Tienda,8,35000,280000
+1282,2024-09-02,Café molido,Bebidas,Bogotá,Tienda,10,18000,180000
+1079,2024-09-02,Maní,Snacks,Bogotá,Online,5,5000,25000
+1311,2024-09-03,Té verde,Bebidas,Medellín,Online,3,12000,36000
+1256,2024-09-05,Chocolate,Bebidas,Cali,Online,9,9500,85500
+1048,2024-09-05,Té verde,Bebidas,Medellín,Online,10,12000,120000
+1059,2024-09-06,Té verde,Bebidas,Barranquilla,Online,3,12000,36000
+1097,2024-09-06,Maní,Snacks,Bogotá,Tienda,1,5000,5000
+1190,2024-09-07,Maní,Snacks,Barranquilla,Online,5,5000,25000
+1074,2024-09-08,Barra de cereal,Snacks,Bogotá,Tienda,6,4200,25200
+1183,2024-09-11,Taza artesanal,Accesorios,Cali,Tienda,8,35000,280000
+1174,2024-09-12,Taza artesanal,Accesorios,Bogotá,Tienda,8,35000,280000
+1007,2024-09-12,Café molido,Bebidas,Bogotá,Online,8,18000,144000
+1042,2024-09-13,Barra de cereal,Snacks,Barranquilla,Tienda,6,4200,25200
+1203,2024-09-13,Galletas,Snacks,Bogotá,Tienda,9,6500,58500
+1085,2024-09-13,Taza artesanal,Accesorios,Cali,Tienda,8,35000,280000
+1222,2024-09-14,Café molido,Bebidas,Bogotá,Online,7,18000,126000
+1109,2024-09-15,Taza artesanal,Accesorios,Bogotá,Online,2,35000,70000
+1014,2024-09-19,Té verde,Bebidas,Barranquilla,Tienda,7,12000,84000
+1176,2024-09-19,Chocolate,Bebidas,Bogotá,Online,2,9500,19000
+1211,2024-09-19,Prensa francesa,Accesorios,Barranquilla,Tienda,10,85000,850000
+1394,2024-09-20,Prensa francesa,Accesorios,Bogotá,Online,4,85000,340000
+1235,2024-09-20,Maní,Snacks,Bogotá,Online,2,5000,10000
+1173,2024-09-21,Taza artesanal,Accesorios,Medellín,Tienda,4,35000,140000
+1224,2024-09-21,Chocolate,Bebidas,Cali,Tienda,7,9500,66500
+1317,2024-09-23,Maní,Snacks,Barranquilla,Online,8,5000,40000
+1316,2024-09-24,Maní,Snacks,Barranquilla,Online,4,5000,20000
+1376,2024-09-26,Chocolate,Bebidas,Medellín,Tienda,3,9500,28500
+1214,2024-09-26,Té verde,Bebidas,Cali,Online,6,12000,72000
+1012,2024-09-26,Maní,Snacks,Barranquilla,Online,3,5000,15000
+1061,2024-09-29,Taza artesanal,Accesorios,Medellín,Online,4,35000,140000
+1058,2024-09-29,Galletas,Snacks,Bogotá,Online,4,6500,26000
+1377,2024-09-30,Café molido,Bebidas,Bogotá,Online,10,18000,180000
+1359,2024-09-30,Prensa francesa,Accesorios,Bogotá,Online,4,85000,340000
+1390,2024-09-30,Taza artesanal,Accesorios,Bogotá,Online,10,35000,350000
+1041,2024-10-04,Prensa francesa,Accesorios,Bogotá,Tienda,3,85000,255000
+1233,2024-10-04,Galletas,Snacks,Cali,Online,9,6500,58500
+1246,2024-10-04,Galletas,Snacks,Cali,Tienda,3,6500,19500
+1050,2024-10-05,Maní,Snacks,Cali,Tienda,8,5000,40000
+1013,2024-10-05,Galletas,Snacks,Cali,Online,1,6500,6500
+1127,2024-10-06,Chocolate,Bebidas,Barranquilla,Tienda,1,9500,9500
+1206,2024-10-06,Galletas,Snacks,Bogotá,Online,10,6500,65000
+1088,2024-10-08,Café molido,Bebidas,Cali,Tienda,10,18000,180000
+1319,2024-10-08,Té verde,Bebidas,Barranquilla,Online,5,12000,60000
+1369,2024-10-09,Té verde,Bebidas,Cali,Tienda,9,12000,108000
+1172,2024-10-09,Barra de cereal,Snacks,Cali,Tienda,2,4200,8400
+1001,2024-10-10,Galletas,Snacks,Medellín,Tienda,6,6500,39000
+1049,2024-10-11,Maní,Snacks,Cali,Online,8,5000,40000
+1209,2024-10-12,Café molido,Bebidas,Medellín,Tienda,2,18000,36000
+1111,2024-10-12,Café molido,Bebidas,Bogotá,Tienda,1,18000,18000
+1106,2024-10-12,Maní,Snacks,Cali,Online,1,5000,5000
+1024,2024-10-13,Café molido,Bebidas,Barranquilla,Tienda,4,18000,72000
+1159,2024-10-13,Prensa francesa,Accesorios,Medellín,Online,1,85000,85000
+1277,2024-10-13,Taza artesanal,Accesorios,Medellín,Tienda,7,35000,245000
+1015,2024-10-14,Barra de cereal,Snacks,Cali,Tienda,2,4200,8400
+1105,2024-10-15,Café molido,Bebidas,Bogotá,Online,7,18000,126000
+1248,2024-10-15,Prensa francesa,Accesorios,Bogotá,Online,8,85000,680000
+1212,2024-10-15,Chocolate,Bebidas,Bogotá,Tienda,10,9500,95000
+1134,2024-10-17,Té verde,Bebidas,Medellín,Online,2,12000,24000
+1260,2024-10-17,Taza artesanal,Accesorios,Barranquilla,Tienda,6,35000,210000
+1104,2024-10-18,Café molido,Bebidas,Cali,Online,2,18000,36000
+1070,2024-10-18,Barra de cereal,Snacks,Barranquilla,Online,2,4200,8400
+1102,2024-10-21,Galletas,Snacks,Bogotá,Online,10,6500,65000
+1091,2024-10-21,Chocolate,Bebidas,Cali,Tienda,8,9500,76000
+1226,2024-10-22,Maní,Snacks,Medellín,Tienda,7,5000,35000
+1290,2024-10-22,Chocolate,Bebidas,Bogotá,Online,3,9500,28500
+1335,2024-10-22,Galletas,Snacks,Medellín,Tienda,8,6500,52000
+1165,2024-10-24,Taza artesanal,Accesorios,Bogotá,Online,7,35000,245000
+1148,2024-10-27,Té verde,Bebidas,Cali,Online,5,12000,60000
+1027,2024-10-28,Chocolate,Bebidas,Barranquilla,Online,3,9500,28500
+1037,2024-10-29,Maní,Snacks,Barranquilla,Tienda,7,5000,35000
+1301,2024-10-29,Café molido,Bebidas,Bogotá,Online,9,18000,162000
+1333,2024-10-30,Barra de cereal,Snacks,Barranquilla,Online,9,4200,37800
+1083,2024-10-31,Prensa francesa,Accesorios,Bogotá,Online,8,85000,680000
+1387,2024-10-31,Café molido,Bebidas,Barranquilla,Online,4,18000,72000
+1100,2024-10-31,Café molido,Bebidas,Cali,Online,4,18000,72000
+1089,2024-10-31,Barra de cereal,Snacks,Bogotá,Online,4,4200,16800
+1018,2024-11-03,Galletas,Snacks,Cali,Online,5,6500,32500
+1092,2024-11-04,Té verde,Bebidas,Cali,Online,4,12000,48000
+1360,2024-11-05,Galletas,Snacks,Barranquilla,Online,1,6500,6500
+1296,2024-11-07,Barra de cereal,Snacks,Barranquilla,Tienda,4,4200,16800
+1124,2024-11-08,Maní,Snacks,Bogotá,Online,1,5000,5000
+1145,2024-11-08,Maní,Snacks,Cali,Online,8,5000,40000
+1231,2024-11-09,Taza artesanal,Accesorios,Cali,Tienda,2,35000,70000
+1150,2024-11-09,Taza artesanal,Accesorios,Cali,Online,8,35000,280000
+1005,2024-11-10,Prensa francesa,Accesorios,Barranquilla,Online,7,85000,595000
+1036,2024-11-10,Taza artesanal,Accesorios,Medellín,Online,1,35000,35000
+1395,2024-11-16,Barra de cereal,Snacks,Bogotá,Online,7,4200,29400
+1034,2024-11-20,Galletas,Snacks,Cali,Tienda,2,6500,13000
+1374,2024-11-20,Maní,Snacks,Cali,Tienda,9,5000,45000
+1361,2024-11-22,Barra de cereal,Snacks,Medellín,Online,7,4200,29400
+1388,2024-11-22,Café molido,Bebidas,Barranquilla,Tienda,5,18000,90000
+1047,2024-11-22,Taza artesanal,Accesorios,Barranquilla,Online,9,35000,315000
+1357,2024-11-22,Maní,Snacks,Medellín,Online,10,5000,50000
+1303,2024-11-23,Barra de cereal,Snacks,Bogotá,Tienda,7,4200,29400
+1363,2024-11-23,Galletas,Snacks,Bogotá,Online,2,6500,13000
+1094,2024-11-24,Galletas,Snacks,Medellín,Online,2,6500,13000
+1178,2024-11-25,Té verde,Bebidas,Bogotá,Tienda,3,12000,36000
+1219,2024-11-26,Barra de cereal,Snacks,Bogotá,Online,8,4200,33600
+1066,2024-11-27,Maní,Snacks,Cali,Online,7,5000,35000
+1344,2024-11-27,Chocolate,Bebidas,Medellín,Online,2,9500,19000
+1201,2024-11-28,Barra de cereal,Snacks,Cali,Online,10,4200,42000
+1152,2024-12-01,Barra de cereal,Snacks,Medellín,Online,6,4200,25200
+1323,2024-12-01,Barra de cereal,Snacks,Bogotá,Online,4,4200,16800
+1060,2024-12-03,Barra de cereal,Snacks,Barranquilla,Tienda,10,4200,42000
+1263,2024-12-04,Café molido,Bebidas,Cali,Tienda,3,18000,54000
+1023,2024-12-05,Taza artesanal,Accesorios,Medellín,Tienda,7,35000,245000
+1347,2024-12-08,Galletas,Snacks,Cali,Online,8,6500,52000
+1381,2024-12-08,Chocolate,Bebidas,Medellín,Tienda,2,9500,19000
+1318,2024-12-09,Chocolate,Bebidas,Cali,Online,8,9500,76000
+1285,2024-12-09,Galletas,Snacks,Bogotá,Online,3,6500,19500
+1180,2024-12-09,Café molido,Bebidas,Medellín,Tienda,1,18000,18000
+1080,2024-12-10,Té verde,Bebidas,Barranquilla,Tienda,10,12000,120000
+1382,2024-12-12,Té verde,Bebidas,Bogotá,Tienda,10,12000,120000
+1339,2024-12-14,Chocolate,Bebidas,Cali,Online,7,9500,66500
+1292,2024-12-15,Prensa francesa,Accesorios,Bogotá,Tienda,10,85000,850000
+1273,2024-12-16,Café molido,Bebidas,Medellín,Tienda,4,18000,72000
+1194,2024-12-17,Chocolate,Bebidas,Medellín,Tienda,2,9500,19000
+1199,2024-12-18,Barra de cereal,Snacks,Barranquilla,Online,10,4200,42000
+1336,2024-12-18,Té verde,Bebidas,Barranquilla,Tienda,10,12000,120000
+1063,2024-12-20,Té verde,Bebidas,Cali,Online,9,12000,108000
+1354,2024-12-20,Té verde,Bebidas,Bogotá,Tienda,3,12000,36000
+1207,2024-12-20,Té verde,Bebidas,Barranquilla,Online,3,12000,36000
+1045,2024-12-21,Café molido,Bebidas,Bogotá,Tienda,9,18000,162000
+1324,2024-12-22,Galletas,Snacks,Medellín,Online,2,6500,13000
+1011,2024-12-23,Maní,Snacks,Medellín,Online,7,5000,35000
+1140,2024-12-25,Té verde,Bebidas,Barranquilla,Tienda,5,12000,60000
+1264,2024-12-28,Prensa francesa,Accesorios,Medellín,Online,5,85000,425000
+1346,2024-12-28,Barra de cereal,Snacks,Bogotá,Tienda,3,4200,12600
+1144,2024-12-29,Café molido,Bebidas,Medellín,Online,6,18000,108000
+1355,2024-12-29,Chocolate,Bebidas,Medellín,Online,8,9500,76000
+1160,2024-12-30,Barra de cereal,Snacks,Medellín,Tienda,9,4200,37800

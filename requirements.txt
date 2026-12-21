@@ -1,0 +1,26 @@
+# Librerías necesarias para ejecutar los notebooks y scripts del libro.
+# Instala con:  pip install -r requirements.txt
+
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.20
+scikit-learn>=1.4
+openpyxl>=3.1
+dash>=2.16
+jupyter>=1.0
+nbformat>=5.9
+nbclient>=0.9
+ipykernel>=6.29
+markdown>=3.5
+pygments>=2.17
+
+# Opcionales (perfilado automático de datos, capítulo 11):
+# ydata-profiling>=4.8
+# sweetviz>=2.1
+
+# Para construir el libro (HTML, PDF y EPUB):
+# pymupdf>=1.24
+# ebooklib>=0.18
+# pillow>=10
