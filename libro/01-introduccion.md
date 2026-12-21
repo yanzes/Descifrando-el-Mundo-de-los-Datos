@@ -94,7 +94,9 @@ Si ves las versiones sin errores, ya estás listo.
 
 ## El repositorio del libro
 
-Todos los datasets, notebooks y scripts de este libro están en la carpeta del proyecto:
+Todos los datasets, notebooks y scripts de este libro están en la carpeta del proyecto y en el repositorio de GitHub:
+
+https://github.com/yanzes/Descifrando-el-Mundo-de-los-Datos
 
 ```text
 Descifrando-el-Mundo-de-los-Datos/

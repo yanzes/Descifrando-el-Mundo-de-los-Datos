@@ -172,7 +172,9 @@ Si una función se comporta distinto en tu versión, revisa la documentación of
 
 ### Recursos del libro
 
-Todos los archivos están en la carpeta del proyecto:
+Todos los archivos están en la carpeta del proyecto y en el repositorio de GitHub:
+
+https://github.com/yanzes/Descifrando-el-Mundo-de-los-Datos
 
 | Recurso | Ruta | Descripción |
 |---|---|---|
