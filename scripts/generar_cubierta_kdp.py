@@ -86,8 +86,24 @@ def wrap_text(text, font, max_width, draw):
             lines.append(cur)
     return lines
 
-lines = wrap_text(back_text, body_font, max_w, draw)
+# Back cover: title, double spacing to subtitle, subtitle, then body text
+titulo_back = "Descifrando el Mundo de los Datos"
+subtitulo_back = "Guía práctica y visual para analizar datos con sentido común"
+
+def draw_block(text, font, color, x, y, line_h):
+    for ln in wrap_text(text, font, max_w, draw):
+        draw.text((x, y), ln, font=font, fill=color)
+        y += line_h
+    return y
+
 y = text_y
+y = draw_block(titulo_back, title_font, "white", text_x, y, int(title_font.size * 1.15))
+# Doble espaciado entre el título y el subtítulo
+y += int(subtitle_font.size * 2)
+y = draw_block(subtitulo_back, subtitle_font, "#a9852f", text_x, y, int(subtitle_font.size * 1.25))
+y += int(body_font.size * 0.9)
+
+lines = wrap_text(back_text, body_font, max_w, draw)
 for ln in lines:
     if ln == "":
         y += int(body_font.size * 0.6)
@@ -128,9 +144,6 @@ spine_img.paste(ha_rot, (0,0), ha_rot)
 
 img.paste(spine_img, (spine_left, 0))
 
-# Back cover title (top)
-draw.text((text_x, text_y - 60), "Descifrando el Mundo de los Datos", font=title_font, fill="white")
-draw.text((text_x, text_y - 60 + 100), "Guia practica y visual para analizar datos con sentido comun", font=subtitle_font, fill="#a9852f")
 
 img.save(OUT, "JPEG", quality=95, dpi=(DPI, DPI))
 print("saved", OUT)

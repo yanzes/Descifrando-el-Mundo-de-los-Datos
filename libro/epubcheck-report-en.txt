@@ -1,0 +1,4 @@
+valid: true
+exitCode: 0
+summary: {"fatals":0,"errors":0,"warnings":0,"infos":0}
+messages: 0

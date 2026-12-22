@@ -109,7 +109,7 @@ def portada_xhtml() -> bytes:
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="es" xml:lang="es">
   <head>
-    <meta name="viewport" content="width=1600, height=2400"/>
+    <meta name="viewport" content="width=1600, height=2560"/>
     <title>Portada</title>
     <style type="text/css">
       html, body { margin: 0; padding: 0; height: 100%; }
@@ -117,8 +117,8 @@ def portada_xhtml() -> bytes:
     </style>
   </head>
   <body epub:type="cover">
-    <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="100%" height="100%" viewBox="0 0 1600 2400" preserveAspectRatio="xMidYMid meet">
-      <image width="1600" height="2400" xlink:href="cover.jpg"/>
+    <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="100%" height="100%" viewBox="0 0 1600 2560" preserveAspectRatio="xMidYMid meet">
+      <image width="1600" height="2560" xlink:href="cover.jpg"/>
     </svg>
   </body>
 </html>
