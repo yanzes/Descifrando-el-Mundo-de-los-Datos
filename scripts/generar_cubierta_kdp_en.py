@@ -1,7 +1,7 @@
 """
 Generates the English KDP paperback wrap cover (back + spine + front).
 
-KDP wrap cover: 6x9 in interior, 159 pages, white paper -> spine 0.358 in, bleed 0.125 in.
+KDP wrap cover: 6x9 in interior, 154 pages, white paper -> spine 0.347 in, bleed 0.125 in.
 Output: libro/assets/cubierta-tapa-blanda-en.jpg
 """
 
@@ -12,7 +12,7 @@ OUT = f"{BASE}/libro/assets/cubierta-tapa-blanda-en.jpg"
 
 PAGE_W = 6.0
 PAGE_H = 9.0
-SPINE = 0.358
+SPINE = 0.347
 BLEED = 0.125
 DPI = 300
 
